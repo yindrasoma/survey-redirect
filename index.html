@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Redirecting to Survey...</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <p>Redirecting you to your survey...</p>
+    <p><a id="surveyLink" href="#">Tap here if you are not redirected automatically</a></p>
+    <script>
+      var webpages = [
+        "https://docs.google.com/forms/d/e/1FAIpQLScZ-bj8yahsxJURXIaWxoxPjRaAeTpliEYlt1xSb-29reDN_A/viewform?usp=header",
+        "https://docs.google.com/forms/d/e/1FAIpQLSf_s9brtzNIRMwoSBnf2hiDGSE-FfnOUzX7u7kd5qT8oR5uoA/viewform?usp=header",
+        "https://docs.google.com/forms/d/e/1FAIpQLSdEYJBJM6yDpgRUqAuRrx-3nvPleKs3TaM9VAJIoT_grHp0tA/viewform?usp=header",
+        "https://docs.google.com/forms/d/e/1FAIpQLSc_-TsSnryiKfg2CFOBS52dx2xjBy1TPLERE9EGYzSTmK_ofg/viewform?usp=header",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeNGzJylkYwElID2Sj78VcyQQ0mDuB2DGKSpHRFa4c8vOyvfQ/viewform?usp=header",
+        "https://docs.google.com/forms/d/e/1FAIpQLSdDnzrDVMNCmk5TbOiyzK8N3JqsNj4bYM7755lIAPRJls1X2g/viewform?usp=header",
+        "https://docs.google.com/forms/d/e/1FAIpQLSd6p7NZiXgbuD-z4VMXxufIafIjbi2OGVLDEoUgfsX9OgKXbw/viewform?usp=header",
+        "https://docs.google.com/forms/d/e/1FAIpQLScQ45C-0Q4kQZoytGG8ziCgW3BRqHDCFCjd8XAbZrwt48Ev6w/viewform?usp=header"
+      ];
+
+      var randomPage = webpages[Math.floor(Math.random() * webpages.length)];
+      document.getElementById("surveyLink").href = randomPage;
+      window.location.href = randomPage;
+    </script>
+  </body>
+</html>
